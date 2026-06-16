@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Tro ly Viet Sang kien Kinh nghiem Giao duc",
+  "description": "Ứng dụng chuyên nghiệp hỗ trợ giáo viên xây dựng bộ đề cương, viết nội dung từng mục, gợi ý đề tài, kiểm tra chuẩn mực và xuất văn bản chuẩn Bộ GD\u0026ĐT Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
